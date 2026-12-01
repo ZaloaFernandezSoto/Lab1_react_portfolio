@@ -2,7 +2,7 @@
 export default function ProjectCard({ project, isReversed }) {
   return (
     <article className={`project-card ${isReversed ? "is-reversed" : ""}`}>
-      <div className="project-media">
+      <div className="project-media" style={{ backgroundColor: project.imageBackground }}>
         <img src={project.image} alt={project.imageAlt} loading="lazy" width="1200" height="800" />
       </div>
 

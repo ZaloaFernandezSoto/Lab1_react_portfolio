@@ -74,6 +74,7 @@ export const projects = [
     title: "Industrial Fault Detection System",
     subtitle: "Data Analytics for Industry · Group project",
     image: "/images/project-fault-detection.svg",
+    imageBackground: "#0F1B3D",
     imageAlt: "Illustration of sensor signals and a neural network detecting a fault",
     description:
       "An end-to-end system that detects and classifies faults in the Tennessee Eastman chemical process, covering 22 operating modes (1 normal and 21 fault types) across 52 process variables.",
@@ -89,6 +90,7 @@ export const projects = [
     title: "Online Recipe Book",
     subtitle: "Web Engineering · Full-stack web application",
     image: "/images/project-recipe-book.svg",
+    imageBackground: "#FFE9E4",
     imageAlt: "Illustration of a recipe card with ingredients and a search bar",
     description:
       "A recipe catalogue built with Django where visitors can browse recipes, dish types and ingredients, search recipes and add new ones through a form.",
@@ -104,6 +106,7 @@ export const projects = [
     title: "Theme Park Travel Website",
     subtitle: "Web Engineering · Multi-page website",
     image: "/images/project-theme-park-site.svg",
+    imageBackground: "#EEF0F8",
     imageAlt: "Illustration of a website layout with a hero banner and content cards",
     description:
       "A responsive multi-page tourism website with a landing page, attractions, hotels, ticket information and a contact page.",
